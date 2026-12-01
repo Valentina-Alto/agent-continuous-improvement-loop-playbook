@@ -6,7 +6,11 @@ An agent is not finished when it is deployed. Real users, changing data, new pol
 
 ## Explore the playbook
 
-Open [the interactive field playbook](./foundry_continuous_improvement_playbook.html) in a browser. It is a standalone HTML file: no installation, server, Azure subscription, or sign-in is required to explore it. External documentation links require internet access; performing the workflows in Foundry requires an appropriately configured project.
+**[Open the live playbook](https://valentina-alto.github.io/agent-continuous-improvement-loop-playbook/)** on GitHub Pages.
+
+To explore it locally, open [index.html](./index.html) in a browser. It is a standalone HTML file: no installation, server, Azure subscription, or sign-in is required to explore it. External documentation links require internet access; performing the workflows in Foundry requires an appropriately configured project.
+
+GitHub Pages publishes the repository root from `main`. The `.nojekyll` file disables template processing so the embedded evaluation examples remain unchanged. Push updates to `main` to republish the site.
 
 The playbook includes:
 
